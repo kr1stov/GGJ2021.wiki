@@ -1,0 +1,12 @@
+**Hauptstory:**
+1)	Der Protagonist reist durch die Galaxie auf der Suche nach Abenteuer und fremden Zivilisationen 
+2)	Als er auf einem scheinbar verlassenem Planeten einen Bruchteil von Überresten einer Zivilisation findet beschließt er diese zu untersuchen
+3)	Nach einem unvorhergesehenem Vorfall (sich selbst schließende Tür/ einstürzender Eingang/etc.) ist er im Untergrund und damit auf dem Planeten gefangen
+4)	Er macht sich auf die Suche nach Informationen die ihm helfen könnten
+5)	Er löst Rätsel, gräbt Artefakte aus, etc. und fängt langsam an die Culture der vergangenen Zivilisation zu verstehen
+6)	Irgendwann hat der Protagonist genug Erkenntnisse gesammelt um entkommen zu können
+7)	Der Protagonist verlässt den Planeten und führt  seine Reise weiter. Er hat ein Abenteuer gesucht und dabei Wissen und Respekt bekommen (so wie hoffentlich auch der Spieler)
+
+**Verblichene Zivilisation:**
+Der Fremde Planet war der Erde in vielen Bereichen voraus: während wir erst mit der weile durch die Globalisierung zusammengefunden hat, gab es auf diesem Planeten schon von Anfang an nur ein Volk, eine Kultur, eine Zivilisation. Auch wenn Konflikte in dieser Zivilisation nichts Unbekanntes waren so gab es keine Kriege, unteranderem auch weil es keine verschiedenen Religionen etc. gibt, die Kulturen der verschiedenen Regionen weichen kaum voneinander ab und auch philosophische Ansichten haben alle bestimmte Übereinstimmungen. Doch daraus ergibt sich auch das größte Problem: Auch wenn die Zivilisation unserer im Bezug auf soziale Gleichheit und Frieden voraus wahr, so wahr sie im Bezug auf Technologie, Gesundheit und Umweltbewusstsein unterentwickelt, dadurch fand sie schließlich auch ihr Ende. Ein friedliches aber hoffnungslose Ende bei welchem die eine einzige Bevölkerungsgruppe langsam in sich einging. Umweltverschmutzung macht den Planeten langsam unbewohnbar aber die stagnierte Zivilisation ist nicht in der Lage sich an die nötigen Veränderungen anzupassen. Gleichzeitig können die dadurch aufbrechenden Krankheiten kaum bekämpft werden da die Medizin es nicht gewohnt ist neuartige Krankheiten zu bekämpfen (durch den Mangel an kultureller Entwicklung entstanden für lange Zeit auch kaum neue Krankheiten), außerdem fehlen die technologischen mittel um der langsam einbrechenden Infrastruktur zu helfen oder auf einen anderen Planeten umzusiedeln (Raumfahrt gibt es in dem Sinne nicht).
+
